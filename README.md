@@ -4,11 +4,11 @@ I make small programs for Linux and Windows. Website: [bartserver.eu](https://ba
 
 ## HUM — Heads Up Music
 
-[![HUM with album art, playback controls, a timeline and a volume slider](https://raw.githubusercontent.com/Bart3x225/HUM/main/docs/hum.png)](https://bartserver.eu/HUM/)
+[![HUM with album art, playback controls, a timeline and a volume slider](https://raw.githubusercontent.com/Bart3x225/HUM/main/docs/hum.png)](https://bartserver.eu/HUM/en/)
 
 A free, open source music overlay for Windows and Linux. It shows what's playing over your games and windows, and lets clicks through.
 
-[Website and live demo (in Polish)](https://bartserver.eu/HUM/) · [Source code](https://github.com/Bart3x225/HUM) · [Download](https://github.com/Bart3x225/HUM/releases/latest)
+[Website and live demo](https://bartserver.eu/HUM/en/) · [Source code](https://github.com/Bart3x225/HUM) · [Download](https://github.com/Bart3x225/HUM/releases/latest)
 
 ## SteelSeries Devices for Omarchy
 
